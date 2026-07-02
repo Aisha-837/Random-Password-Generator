@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(44, 145, 123);
+}
+h1{
+    font-family: "Roboto Condensed", sans-serif;
+}
+button{
+    background-color: pink;
+    height: 30px;
+    width: 100px;
+    font-weight: bolder;
+    font-size: 15px;
+}
+input{
+    height: 30px;
+    
+}
